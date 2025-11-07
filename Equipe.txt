@@ -1,0 +1,9 @@
+RM:565191 Nome: Gabriel Akira
+RM:561820 Nome: Gustavo Santos
+RM:556645 Nome: Mauro Carlos
+
+link do repositório: https://github.com/EnoTech-CP1-FRONT/Sprint4-Edge.git
+link do vídeo: https://www.youtube.com/watch?v=bYtuCf4-30w
+
+O Projeto está funcionando junto ao projeto final.
+link do repositório: https://github.com/EnoTech-CP1-FRONT/PassaPraEla.git
